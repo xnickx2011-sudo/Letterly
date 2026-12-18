@@ -1,0 +1,18 @@
+{
+  "default": "qwen2.5:7b",
+  "optional": "qwen2.5:3b",
+  "models": [
+    {
+      "name": "qwen2.5:7b",
+      "manifest_sha256": "156bcbf71df68f7a6581fb4ab306ed921b8114d82b6eaeab5c0442785ea9b4c3",
+      "manifest_file": "manifests/qwen2.5-7b.json",
+      "download_bytes": 4683088190
+    },
+    {
+      "name": "qwen2.5:3b",
+      "manifest_sha256": "cd232a7a8d590449a99eb8fe29b614ef9bf3624d2d17faa496e1135ba4188be0",
+      "manifest_file": "manifests/qwen2.5-3b.json",
+      "download_bytes": 1929913289
+    }
+  ]
+}
