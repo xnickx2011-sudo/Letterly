@@ -1,0 +1,11 @@
+.DS_Store
+build/
+dist/
+Letterly.app/Contents/MacOS/
+Letterly.app/Contents/_CodeSignature/
+.env
+.env.*
+*.gguf
+*.tar
+*.zip
+*.part-*
